@@ -1,0 +1,14 @@
+{
+  "name": "stremio-nnm-rutracker-addon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Stremio-аддон: поиск и стриминг торрентов с NNM-Club и RuTracker",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/start.mjs",
+    "test": "node --test --experimental-test-isolation=none \"test/*.test.mjs\""
+  }
+}

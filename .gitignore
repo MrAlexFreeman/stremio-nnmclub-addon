@@ -1,0 +1,12 @@
+node_modules/
+# Cookies RuTracker (содержат cf_clearance/bb_data — никогда не коммитить)
+addon/.rutracker-cookies.json
+.rutracker-cookies.json
+.rutracker-cookies*.json
+.rutracker-browser/
+# локальные настройки
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
